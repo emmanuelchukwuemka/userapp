@@ -1,0 +1,126 @@
+{
+  "project_info": {
+    "project_number": "378256963900",
+    "project_id": "beyondyou-c2149",
+    "storage_bucket": "beyondyou-c2149.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378256963900:android:9e73f0455b6b41c6948639",
+        "android_client_info": {
+          "package_name": "com.beyondyou.BeyondYou"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "378256963900-p9mvgba1iuru7ckg0cjegp2kofe33k17.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beyondyou.BeyondYou",
+            "certificate_hash": "487e7ab843a22751314d0aa97d82d621490f9e26"
+          }
+        },
+        {
+          "client_id": "378256963900-rp58ms513hvc5gcu6fiabr5b9075e3qu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyxZ3ImSaihYd05_ikmR_ht28w3HLyjKA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "378256963900-rp58ms513hvc5gcu6fiabr5b9075e3qu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "378256963900-7ng55udo4sk04vu5su6s8kof6ejurh1r.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.beyondyounet.BeyondYounet.providerapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378256963900:android:5a1939650afc2896948639",
+        "android_client_info": {
+          "package_name": "com.beyondyounet.BeyondYounet.provider"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "378256963900-rp58ms513hvc5gcu6fiabr5b9075e3qu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyxZ3ImSaihYd05_ikmR_ht28w3HLyjKA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "378256963900-rp58ms513hvc5gcu6fiabr5b9075e3qu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "378256963900-7ng55udo4sk04vu5su6s8kof6ejurh1r.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.beyondyounet.BeyondYounet.providerapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378256963900:android:4e2cd7c1e03e60a5948639",
+        "android_client_info": {
+          "package_name": "com.beyondyounet.BeyondYounet.services"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "378256963900-rp58ms513hvc5gcu6fiabr5b9075e3qu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyxZ3ImSaihYd05_ikmR_ht28w3HLyjKA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "378256963900-rp58ms513hvc5gcu6fiabr5b9075e3qu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "378256963900-7ng55udo4sk04vu5su6s8kof6ejurh1r.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.beyondyounet.BeyondYounet.providerapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
